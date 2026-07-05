@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+news:
+  api:
+    base-url: https://hn.algolia.com
+    default-page-size: 10
+    max-page-size: 50
